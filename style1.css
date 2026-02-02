@@ -202,11 +202,11 @@ ul {
       font-size: 14px;
      }
 
-     .text-footer2 {
+   /*  .text-footer2 {
       float: right;
       color: #f7f3f3;
       font-size: 14px;
-     }
+     } */
 
      /* media query for navbar */
       @media (max-width: 600px) {
